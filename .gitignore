@@ -6,5 +6,4 @@ dist/
 build/
 *.spec
 .DS_Store
-bin/
 output/

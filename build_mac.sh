@@ -12,6 +12,9 @@ EXTRA_ARGS=()
 if [ -f "bin/chdman" ]; then
     EXTRA_ARGS+=(--add-binary "bin/chdman:bin")
 fi
+if [ -f "bin/libSDL3.0.dylib" ]; then
+    EXTRA_ARGS+=(--add-binary "bin/libSDL3.0.dylib:bin")
+fi
 
 pyinstaller --noconfirm --windowed --name "chdman++" \
     --collect-all customtkinter \
